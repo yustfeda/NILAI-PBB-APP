@@ -1,0 +1,5 @@
+{
+  "name": "Pbb app v. 1.3",
+  "description": "PBB25: A responsive web application for scoring PBB (Peraturan Baris Berbaris) competitions, featuring participant management, a detailed scoring sheet, and a final ranking summary.",
+  "requestFramePermissions": []
+}
